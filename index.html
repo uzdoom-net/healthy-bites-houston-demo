@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100% Halal Tiffin Service in North Houston | Healthy Bites</title>
+<meta name="description" content="100% halal home-style tiffin meals in North Houston and Conroe, Texas. Weekly plans $65-$95. Order on WhatsApp 346-242-5756.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f6fbf7;--ink:#17352b;--accent:#0e7c61;--accent2:#0a5c48;--card:#ffffff;--muted:#56705f}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(246,251,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;font-weight:700;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:.95rem;letter-spacing:.04em}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;letter-spacing:.03em;border:none;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{opacity:.92}
+.btn-ghost{background:transparent;color:var(--ink)!important;border:2px solid var(--accent)}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,.15) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:70px;padding-bottom:70px;width:100%}
+.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.8rem;font-weight:600;color:#ffb59e;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700;max-width:640px}
+.hero p{font-size:1.15rem;max-width:540px;margin:18px 0 28px;color:rgba(255,255,255,.92)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{background:var(--accent);color:#fff}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:10px 36px;justify-content:center;padding-top:16px;padding-bottom:16px;font-weight:600;letter-spacing:.04em;text-align:center}
+section{padding:76px 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 44px}
+.sec-head .eyebrow{color:var(--accent)}
+.sec-head h2{font-size:clamp(2rem,4vw,2.9rem)}
+.sec-head p{color:var(--muted);margin-top:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{background:var(--card);border-radius:18px;padding:32px 26px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.step .num{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.15rem;margin-bottom:16px}
+.step h3{font-size:1.45rem;margin-bottom:8px}
+.step p{color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.split .photo{border-radius:22px;overflow:hidden;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 16px 44px rgba(0,0,0,.14)}
+.split .photo img{width:100%;height:520px;object-fit:cover}
+.split h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:16px}
+.split p{color:var(--muted);margin-bottom:14px}
+.ticks{list-style:none;margin:18px 0 26px}
+.ticks li{padding:7px 0 7px 32px;position:relative;font-weight:500}
+.ticks li::before{content:'\2713';position:absolute;left:0;color:var(--accent);font-weight:700}
+.alt{background:#e4f2e8}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dish{background:var(--card);border-radius:16px;padding:24px;box-shadow:0 6px 24px rgba(0,0,0,.05)}
+.dish h3{font-size:1.35rem;color:var(--accent);margin-bottom:6px}
+.dish p{color:var(--muted);font-size:.97rem}
+.note{text-align:center;color:var(--muted);margin-top:26px;font-style:italic}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.plan{background:var(--card);border-radius:20px;padding:36px 28px;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.plan.featured{border:2px solid var(--accent);transform:translateY(-8px)}
+.plan h3{font-size:1.5rem}
+.plan .price{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;font-weight:700;color:var(--accent);margin:12px 0 2px}
+.plan .per{color:var(--muted);margin-bottom:18px}
+.plan ul{list-style:none;color:var(--muted);margin-bottom:26px;flex:1}
+.plan ul li{padding:5px 0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.05)}
+.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#fff;font-weight:600;letter-spacing:.05em;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.faq{max-width:780px;margin:0 auto}
+.faq details{background:var(--card);border-radius:14px;padding:20px 24px;margin-bottom:14px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.faq summary{font-weight:600;cursor:pointer;font-size:1.05rem}
+.faq p{color:var(--muted);margin-top:10px}
+.order{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff}
+.order .sec-head p{color:rgba(255,255,255,.85)}
+.order .sec-head .eyebrow{color:#fff;opacity:.85}
+form{max-width:640px;margin:0 auto;background:#fff;color:var(--ink);border-radius:20px;padding:36px;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+label{display:block;font-weight:600;margin:16px 0 6px}
+input,select{width:100%;padding:13px 15px;border:1.5px solid #ddd;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff}
+form .btn{width:100%;margin-top:26px;padding:15px}
+.form-note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:14px}
+footer{background:#0b3d30;color:rgba(255,255,255,.85);padding:44px 0 30px;text-align:center}
+footer .logo{color:#fff}
+footer p{margin-top:10px;font-size:.95rem}
+footer a{color:#fff}
+.demo-note{margin-top:22px;font-size:.8rem;opacity:.55;letter-spacing:.08em;text-transform:uppercase}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.28)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:860px){.logo{font-size:1.18rem}.btn{white-space:nowrap;padding:10px 18px}.nav{padding:10px 0}.grid3,.plans,.menu-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.split .photo img{height:360px}.nav-links a:not(.btn){display:none}.plan.featured{transform:none}section{padding:56px 0}form{padding:26px 20px}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Healthy <span>Bites</span></a>
+<nav class="nav-links">
+<a href="#how">How It Works</a><a href="#menu">Menu</a><a href="#plans">Plans</a><a href="#gallery">Gallery</a>
+<a class="btn" href="https://wa.me/13462425756" target="_blank" rel="noopener">WhatsApp Us</a>
+</nav></div></header>
+
+<section class="hero" id="top" style="padding:0">
+<img class="bg" src="https://images.pexels.com/photos/4224305/pexels-photo-4224305.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Chicken biryani served on black plates">
+<div class="wrap">
+<div class="eyebrow">100% Halal Tiffin · North Houston</div>
+<h1>Healthy Home Food, Without the Cooking</h1>
+<p>100% halal home-style tiffin meals in North Houston and Conroe — fresh, balanced plates for busy professionals, students and families.</p>
+<div class="hero-cta">
+<a class="btn" href="#order">Start Your Tiffin</a>
+<a class="btn btn-ghost" style="color:#fff!important;border-color:#fff" href="#plans">See Plans</a>
+</div></div></section>
+
+<div class="trust"><div class="wrap"><span>100% Halal</span><span>Home-Style &amp; Balanced</span><span>Weekly Plans $65–$95</span><span>Order on WhatsApp</span></div></div>
+
+<section id="how"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Simple &amp; Fresh</div><h2>How It Works</h2>
+<p>No apps, no complicated sign-ups. Your tiffin is one WhatsApp message away.</p></div>
+<div class="grid3">
+<div class="step"><div class="num">1</div><h3>Choose Your Plan</h3><p>Start with a single tiffin or a weekly plan — message us on WhatsApp and we will set up what fits your week.</p></div>
+<div class="step"><div class="num">2</div><h3>We Cook Fresh</h3><p>Meals are cooked fresh, home-style and balanced — hearty mains, vegetables, dal and rice in sensible portions.</p></div>
+<div class="step"><div class="num">3</div><h3>Delivered to You</h3><p>Your tiffin is ready for you in North Houston / Conroe. Message us to check delivery or pickup for your area.</p></div>
+</div></div></section>
+
+<section class="alt"><div class="wrap split">
+<div class="photo"><img src="https://images.pexels.com/photos/5410401/pexels-photo-5410401.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Biryani in a cooking pan with cashews and herbs" loading="lazy"></div>
+<div>
+<div class="eyebrow" style="color:var(--accent)">About Us</div>
+<h2>Real Food, Made at Home</h2>
+<p>Healthy Bites prepares 100% halal tiffin meals in North Houston, Texas. We believe weekday food should taste like home — fresh, balanced and satisfying, not heavy takeout.</p>
+<p>Whether you are working long hours, studying, or feeding a family, our weekly tiffin plans keep wholesome halal food ready without daily cooking.</p>
+<ul class="ticks"><li>100% halal meals</li>
+<li>Fresh home-style cooking</li>
+<li>Single tiffins $18–$25</li>
+<li>Weekly plans $65–$95</li></ul>
+<a class="btn" href="https://wa.me/13462425756" target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div></div></section>
+
+<section id="menu"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">From Our Kitchen</div><h2>What Goes in Your Tiffin</h2>
+<p>A rotating home-style menu with balanced, filling plates.</p></div>
+<div class="menu-grid"><div class="dish"><h3>Chicken Dishes</h3><p>Home-style chicken curries and grills in the rotation.</p></div>
+<div class="dish"><h3>Biryani &amp; Rice</h3><p>Fragrant biryani and rice plates.</p></div>
+<div class="dish"><h3>Dal &amp; Lentils</h3><p>Wholesome dal for everyday balance.</p></div>
+<div class="dish"><h3>Vegetable Sabzi</h3><p>Fresh seasonal vegetables, cooked simply.</p></div>
+<div class="dish"><h3>Roti &amp; Bread</h3><p>Soft breads to complete the meal.</p></div>
+<div class="dish"><h3>Veg Options</h3><p>Vegetarian dishes every week.</p></div></div>
+<p class="note">Sample dishes shown — message us on WhatsApp for this week's menu.</p>
+</div></section>
+
+<section class="alt" id="plans"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Weekly Plans</div><h2>Plans &amp; Prices</h2>
+<p>Single tiffins or weekly plans — message us on WhatsApp to confirm your plan and start date.</p></div>
+<div class="plans"><div class="plan"><h3>Single Tiffin</h3><div class="price">$18–$25</div><div class="per">per tiffin</div><ul><li>Fresh 100% halal meal</li><li>Great way to try us first</li><li>WhatsApp ordering</li></ul><a class="btn" href="https://wa.me/13462425756?text=Assalamualaikum!%20I%20am%20interested%20in%20your%20halal%20tiffin%20plans.%20Please%20share%20details." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+<div class="plan featured"><h3>Weekly Plan</h3><div class="price">$65–$95</div><div class="per">per week</div><ul><li>Fresh meals through the week</li><li>Rotating home-style menu</li><li>WhatsApp ordering</li></ul><a class="btn" href="https://wa.me/13462425756?text=Assalamualaikum!%20I%20am%20interested%20in%20your%20halal%20tiffin%20plans.%20Please%20share%20details." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+<div class="plan"><h3>Family / Custom</h3><div class="price">Ask Us</div><div class="per">tell us your needs</div><ul><li>Plans sized for your household</li><li>Home-style halal menu</li><li>WhatsApp ordering</li></ul><a class="btn" href="https://wa.me/13462425756?text=Assalamualaikum!%20I%20am%20interested%20in%20your%20halal%20tiffin%20plans.%20Please%20share%20details." target="_blank" rel="noopener">Ask on WhatsApp</a></div></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Gallery</div><h2>From Our Kitchen</h2>
+<p>Home-style plates, cooked the way family food should be.</p></div>
+<div class="gallery"><figure class="tile"><img src="https://images.pexels.com/photos/9609854/pexels-photo-9609854.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Chicken biryani in a ceramic bowl" loading="lazy"><figcaption>Chicken Biryani</figcaption></figure>
+<figure class="tile"><img src="https://images.pexels.com/photos/28674660/pexels-photo-28674660.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Chicken biryani with spicy curry" loading="lazy"><figcaption>Biryani &amp; Curry</figcaption></figure>
+<figure class="tile"><img src="https://images.pexels.com/photos/9609868/pexels-photo-9609868.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Chicken biryani with traditional condiments" loading="lazy"><figcaption>Biryani Bowl</figcaption></figure>
+<figure class="tile"><img src="https://images.pexels.com/photos/12737918/pexels-photo-12737918.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian dish with naan and condiments" loading="lazy"><figcaption>Naan &amp; Curry</figcaption></figure>
+<figure class="tile"><img src="https://images.pexels.com/photos/19781594/pexels-photo-19781594.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Curry, beans and rice plates" loading="lazy"><figcaption>Balanced Plates</figcaption></figure>
+<figure class="tile"><img src="https://images.pexels.com/photos/8818657/pexels-photo-8818657.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Indian thali served festive style" loading="lazy"><figcaption>Home Thali</figcaption></figure></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Questions</div><h2>Frequently Asked</h2></div>
+<div class="faq"><details><summary>Is the food 100% halal?</summary><p>Yes — Healthy Bites meals are 100% halal. Message us on WhatsApp with any ingredient questions.</p></details>
+<details><summary>What do plans cost?</summary><p>Single tiffins are $18–$25 and weekly plans run $65–$95 depending on meals. Message us and we will confirm the right plan for you.</p></details>
+<details><summary>Which areas do you serve?</summary><p>We serve North Houston and Conroe, Texas. Send us your neighbourhood on WhatsApp to confirm delivery or pickup.</p></details>
+<details><summary>How do I order?</summary><p>Message us on WhatsApp at 346-242-5756 — or use the enquiry form above and it opens WhatsApp with your details ready.</p></details></div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Get Started</div><h2>Order Your Tiffin</h2>
+<p>Fill this in and it opens WhatsApp with your enquiry ready to send — no account, no payment online.</p></div>
+<form id="orderForm">
+<label for="name">Your name</label>
+<input id="name" type="text" placeholder="e.g. Ahmed Khan" required>
+<label for="area">Your area / neighbourhood</label>
+<input id="area" type="text" placeholder="e.g. Conroe / Spring / North Houston" required>
+<label for="plan">I am interested in</label>
+<select id="plan"><option>Single tiffin — $18–$25</option>
+<option>Weekly plan — $65–$95</option>
+<option>Family / custom plan</option>
+<option>Not sure yet — please advise</option></select>
+<label for="start">Preferred start date</label>
+<input id="start" type="date">
+<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+<p class="form-note">Opens WhatsApp with your details filled in. We reply there with the menu and confirmation.</p>
+</form>
+</div></section>
+
+<footer><div class="wrap">
+<a class="logo" href="#top">Healthy <span>Bites</span></a>
+<p>100% halal home-style tiffin meals in North Houston &amp; Conroe, Texas.</p>
+<p>WhatsApp: <a href="https://wa.me/13462425756" target="_blank" rel="noopener">346-242-5756</a> · Instagram: @healthybites_houston</p>
+<p class="demo-note">Demo website concept</p>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/13462425756" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.3.7 2.8 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.3 11.5 7.7 16 7.7s8.2 3.6 8.2 8-3.7 9-8.2 9zm4.5-6.6c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-2.3-1.1-3.8-2.4-4.7-4-.2-.4.2-.5.6-1.4.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.6 3.8 4.9 5 1.7.9 2.3 1 3.1.8.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.4-.3z"/></svg></a>
+
+<script>
+document.getElementById('orderForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var area = document.getElementById('area').value.trim();
+  var plan = document.getElementById('plan').value;
+  var start = document.getElementById('start').value;
+  var msg = "Assalamualaikum! I am " + name + " from " + area + ". I am interested in: " + plan + ".";
+  if (start) msg += " Preferred start date: " + start + ".";
+  msg += " Please share this week's menu and details.";
+  window.open("https://wa.me/13462425756?text=" + encodeURIComponent(msg), "_blank");
+});
+</script>
+</body>
+</html>
